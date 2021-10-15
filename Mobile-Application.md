@@ -40,7 +40,7 @@ Sample Regex:
 * [Test Mobile Regex Here](https://regex101.com/r/AtoQ20/1)
 
 
-### Number Input (Percentage, Price)
+### Number Input
 1. Validate input within reasonable range
 > Percentage: `1-100` (range 1 -100)
 
