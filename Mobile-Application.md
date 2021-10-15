@@ -55,6 +55,8 @@ Sample Regex:
 2. Trim input
 3. Validate only number and dash
 4. Validate format date YYYY-mm-dd to server
+5. End date is after or the same to the date of start. 
+> Eg: `startDate: 2021-10-09 , endDate: 2021-10-10`
 
 Sample Regex:
 * ""
@@ -65,6 +67,8 @@ Sample Regex:
 2. Trim input
 3. Validate only number and ":"
 4. Validate format time H:i:s in 24Hours format to Server
+5. End time is after to the time of start. 
+> Eg: `startTime: 10:30:00 , endTime: 11:00:00`
 
 Sample Regex:
 * ""
