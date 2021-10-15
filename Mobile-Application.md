@@ -41,10 +41,20 @@ Sample Regex:
 
 
 ### Number Input (Percentage, Price)
-1. Validate input within reasonable range as example 1-100 for percentage
+1. Validate input within reasonable range
+> Percentage: `1-100` (range 1 -100)
+
+> Postcode: `10000 - 99999` (fixed 5 round numbers)
+
+> Price: `0.01 - 999999.99` ( range 0 - 999999 round numbers and 2 decimals)
+
+> Latitude: `2.000000 - 4.000000` ( range 2-4 with max 6 decimals accuracy)
+
+> Longitude: `100.000000 - 107.000000` ( range 100-107 with max 6 decimals accuracy)
+
 2. Trim input
 3. Validate only numeric type
-4. Validate format if using decimal within 2 decimals or round number
+4. Validate format if within acceptable decimals or round number
 
 Sample Regex:
 * ""
