@@ -40,3 +40,22 @@ Sample Regex:
 * [Test Mobile Regex Here](https://regex101.com/r/AtoQ20/1)
 
 
+### Number Input (Percentage, Price)
+1. Validate input within reasonable range as example 1-100 for percentage
+2. Trim input
+3. Validate only numeric type
+4. Validate format if using decimal within 2 decimals or round number
+
+Sample Regex:
+* ""
+* 
+
+### Date Input
+1. Validate input within reasonable timeframe
+2. Trim input
+3. Validate only number and dash
+4. Validate format date YYYY-mm-dd
+
+Sample Regex:
+* ""
+* 
