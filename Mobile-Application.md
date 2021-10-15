@@ -51,10 +51,20 @@ Sample Regex:
 * 
 
 ### Date Input
-1. Validate input within reasonable timeframe
+1. Validate input within reasonable dateframe (min and max)
 2. Trim input
 3. Validate only number and dash
 4. Validate format date YYYY-mm-dd
+
+Sample Regex:
+* ""
+* 
+
+### Time Input
+1. Validate input within reasonable timeframe
+2. Trim input
+3. Validate only number and ":"
+4. Validate format time H:i:s in 24Hours format
 
 Sample Regex:
 * ""
