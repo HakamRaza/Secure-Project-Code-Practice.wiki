@@ -8,3 +8,6 @@
 ### Commits
 1. No commit should be done containing keys or secrets inside the changes.
 2. Delete any commit histories that can show changes containing keys or secrets.
+
+### Emails
+1. 
