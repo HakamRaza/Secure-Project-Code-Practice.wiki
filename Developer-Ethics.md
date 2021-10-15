@@ -10,4 +10,6 @@
 2. Delete any commit histories that can show changes containing keys or secrets.
 
 ### Emails
-1. 
+1. Validate email user and domain must be from known source
+2. Avoid clicking embedded or download attachment link or button before making sure of source.
+3. Careful on urgent email that require sensitive information
