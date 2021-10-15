@@ -12,7 +12,7 @@
 ### Fetching Keys & Secrets
 1. All keys & secrets must be fetch not directly from .env rather by abstract layer of config.
 
-Example Laravel:
+Example Laravel Framework:
 > - Add key to .env `MAIL_API_KEY = FAKE1234qwert12345qwert1234qwert@#$%^KEY`
 > - Add relation at config > services.php 
 > `'mailer' => ['key' => env('MAIL_API_KEY')],`
@@ -44,4 +44,8 @@ Example Laravel:
 
 ## Handling Response
 ### Unspecific Response
+1. Generalize response not specific to the source of error. Example:
+> Instead of `Wrong password input`, use `The username or password did not match.`
 
+2. Do not confirmed the credibility of input. Example:
+> Instead of `Recovery email has been successfully sent to john@doe.com`, use `Check the inbox for the recovery email.`
