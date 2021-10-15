@@ -1,14 +1,23 @@
 ## Input Validation
 
-### Username Input
-1. Validate length is min 5 char and max 30 char
+### Name Input
+1. Validate length is min 5 char and max 100 char
 2. Sanitize, canonicalize and trim input
-3. Validate to contain capital case, number, and special character
+3. Validate to contain letters, space and @ only
 4. Validate type is string
 
 Sample Regex:
-* ""
-* [Test Password Regex Here](https://regex101.com/r/164pzw/1)
+* "/^[a-z ,.`'´@-]+$/i"
+* [Test Name Regex Here](https://regex101.com/r/wj6uXC/1)
+
+### Username Input
+1. Validate length is min 5 char and max 30 char
+2. Sanitize, canonicalize and trim input
+3. Validate to contain alphanumeric dash
+4. Validate type is string
+
+Sample Regex:
+
 
 ### Password Input
 1. Validate length is min 8 characters
