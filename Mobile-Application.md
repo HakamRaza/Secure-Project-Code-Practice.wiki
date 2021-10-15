@@ -83,3 +83,15 @@ Sample Regex:
 Sample Regex:
 * ""
 * 
+
+### Address Input
+1. Validate input separately the address, city and state
+2. Sanitize, canonicalize and trim input
+3. Validate address to contain alphanumeric dash with max char 225
+4. Validate city and state only contain letters and space with max char 30
+5. Recommended using picker for city and state with predetermined input
+6. Validate all type are string
+
+Sample Regex:
+* ""
+* 
