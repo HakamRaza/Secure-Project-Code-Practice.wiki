@@ -95,3 +95,42 @@ Sample Regex:
 Sample Regex:
 * ""
 * 
+
+
+### Email Input
+1. Validate length is min 8 char
+2. Sanitize, canonicalize and trim input
+3. Validate to contain alphanumeric characters
+4. Validate type is string converted in lower case
+
+Sample Regex:
+* "/^(([^<>()\[\]\\.,;:\s@"]+(\.[^<>()\[\]\\.,;:\s@"]+)*)|(".+"))@((\[[0-9]{1,3}\.[0-9]{1,3}\.[0-9]{1,3}\.[0-9]{1,3}\])|(([a-zA-Z\-0-9]+\.)+[a-zA-Z]{2,}))$/"
+* [Test Email Regex Here](https://regex101.com/r/cbMyzj/1)
+
+
+## File Upload Validation
+1. Create a array string of file extension whitelist
+2. Validate extension (less secure!)
+3. Validate max file size
+
+Example JS:
+`const fileExtArr = ["png", "jpeg", "tft", "bmp", "jpg"];
+const maxFileSize = 4194587;
+`
+
+`function validateUploadedFile(elementId) {
+	let fileElement = getElement(elementId);
+	const ext = fileUploadJson.docType || "";
+	if (ext == "" || fileExtArr.indexOf(ext.toLowerCase()) < 0) {
+		fileElement.parentElement.parentElement.nextElementSibling.innerHTML = "Please select a file type (PNG, JPEG, TFT, BPM, JPG, PDF)";
+		disableLoader();
+		return false;
+	} else if (parseInt(fileElement.getAttribute('fs')) > maxFileSize) {
+		fileElement.parentElement.parentElement.nextElementSibling.innerHTML = "File size exceeds 4MB. Kindly select a different file";
+		disableLoader();
+		return false;
+	}
+	return true;
+}
+`
+
