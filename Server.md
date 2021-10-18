@@ -40,6 +40,22 @@ Example Laravel Framework:
 ### Request Input Validation
 
 ### Semantic Data Checks
+1. Check the data request belong to the requester.
+
+Example Laravel Framework:
+a. Implementation of policy for controller or
+
+> `public function update(User $user, Relation $relation){
+>     return $user->relation_id === $relation->user_id;
+> }`
+
+b. Query the data belong to the user and then update if found
+
+> `$hello = Hello::where("user_id", Auth::user()->id)->first();`
+
+> `if($hello->isNotEmpty){
+>    $hello->update(['whatever' => $request->whatever]);
+> }`
 
 
 ## Handling Response
