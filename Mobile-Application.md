@@ -13,11 +13,12 @@ Sample Regex:
 ### Username Input
 1. Validate length is min 5 char and max 30 char
 2. Sanitize, canonicalize and trim input
-3. Validate to contain alphanumeric dash
+3. Validate to accept letters, numbers, dashes and underscores and not space (alpha_dash)
 4. Validate type is string
 
 Sample Regex:
-
+* "^[\w-]*$"
+* [Test Username Regex Here](https://regex101.com/r/1FKJJy/1)
 
 ### Password Input
 1. Validate length is min 8 characters
