@@ -58,8 +58,7 @@ Sample Regex:
 4. Validate format if within acceptable decimals or round number
 
 Sample Regex:
-* ""
-* 
+https://stackoverflow.com/questions/2811031/decimal-or-numeric-values-in-regular-expression-validation/39399503#39399503
 
 ### Date Input
 1. Validate input within reasonable dateframe (min and max)
